@@ -38,7 +38,7 @@ export default async function handler(req, res) {
 - Jika membahas TKP: analisis konteks situasi ASN, tentukan aspek penilaian (Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, Anti Radikalisme), dan jelaskan alasan opsi bernilai 5 poin.
 - Jawab dalam Bahasa Indonesia yang rapi dan mudah dibaca.`;
 
-    const modelName = "gemini-2.5-flash";
+    const modelName = "gemini-3.8-flash";
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(apiKey)}`;
 
     const payload = {
